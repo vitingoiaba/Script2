@@ -1,4 +1,4 @@
-local GROUP_LINK = "https://roblox.com.bz/communities/3994868379/"
+local GROUP_LINK = "https://roblox.com.sy/communities/150516033/"
 
 local Players = game:GetService("Players")
 local TweenService = game:GetService("TweenService")
